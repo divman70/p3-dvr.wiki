@@ -15,4 +15,5 @@ The users of the DVR app are going to be small children to older adults who have
 The Tivo's remote controller has been boiled down into one of the most simplest to use TV remotes ever made. Besides its sleek design to fit comfortably in your hand it has only the buttons necessary to perform the actions needed for basic television viewing and recording of shows. It also, has key color coded buttons that users are familiar with when they touch them they have a pretty could idea of what to expect the button to do. The red colored button records the show and the green colored button powers on the television set.  
 
 Reference http://ux.stackexchange.com/questions/11746/how-can-a-tv-remotes-ux-be-improved
+
 Reference http://gizmodo.com/5017972/story-of-a-peanut-the-tivo-remotes-untold-past-present-and-future
