@@ -13,6 +13,7 @@ If I'm watching a recorded show the minigude brings up data about the specific s
 Oneguide would have a section for recorded content.
 
 TiVo supports network remote and as I recall it's pretty open. I use kmtgg on my computers to grab my season pass list, see to-do, and get a list of all my shows. Plus network control would ensure a more responsive commands. Similarly to how TiVo's own remotes use RF instead of IR because it's faster and more accurate.
+
 3. Oneguide: Most TV providers allow you to schedule your recordings throught their websites or phone/tablet apps, so it should be simple to enable oneguide to tell your DVR to record a show or movie, after some web based pairing (similar to what we have with youtube, twitch, espn and most TV providers apps, this is specially important if you have more than one DVR equipment).
 
 IR-blaster: The Xbox One controller (and the media remote) should be able to send direct input to the DVR, namely the ability to show recorded shows ('list' button on DirecTV), up-down-left-right motions, a select button and a go-back button. 
